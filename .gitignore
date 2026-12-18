@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+data/cache/
+checkpoints/trained/
+results/trained/
+results/evaluation/
+.ruff_cache/
+checkpoints/ResNet-18_*.pth

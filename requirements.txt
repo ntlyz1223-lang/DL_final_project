@@ -1,0 +1,11 @@
+# Tested with Python 3.12. CPU and CUDA wheels use the same public versions.
+torch==2.9.1
+torchvision==0.24.1
+numpy==2.3.5
+matplotlib==3.10.8
+pyarrow==22.0.0
+Pillow==12.1.1
+av==16.0.1
+
+# Kernel for demo/demo.ipynb (also installs IPython).
+ipykernel==7.4.0
